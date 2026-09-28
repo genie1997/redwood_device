@@ -1,5 +1,7 @@
 # Xiaomi addition, not in plat_property_contexts
+ro.product.marketname       u:object_r:build_prop:s0 exact string
 ro.product.odm.marketname   u:object_r:build_odm_prop:s0 exact string
+ro.product.vendor.marketname u:object_r:build_vendor_prop:s0 exact string
 
 # Camera
 ro.camera.req.fmq.size        u:object_r:camera_config_prop:s0 exact int
