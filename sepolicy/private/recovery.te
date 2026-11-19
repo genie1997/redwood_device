@@ -1,0 +1,4 @@
+recovery_only(`
+  set_prop(recovery, adbd_recovery_prop)
+  set_prop(recovery, ctl_adbd_prop)
+')

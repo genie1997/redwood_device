@@ -10,3 +10,6 @@ persist.camera.aiasd.isovalue u:object_r:camera_config_prop:s0 exact int
 
 # Sensors
 persist.sensor.sardisable     u:object_r:sensors_hal_prop:s0 exact
+
+# Recovery
+ro.adb.secure.recovery        u:object_r:adbd_recovery_prop:s0 exact bool
