@@ -4,7 +4,7 @@ suspend.short_suspend_threshold_millis=5000
 # Audio
 aaudio.hw_burst_min_usec=2000
 aaudio.mmap_exclusive_policy=2
-aaudio.mmap_policy=1
+aaudio.mmap_policy=2
 persist.vendor.audio.avs.afe_api_version=9
 persist.vendor.audio.bcl.enabled=false
 persist.vendor.audio.fluence.speaker=true
