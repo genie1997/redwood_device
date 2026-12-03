@@ -96,6 +96,10 @@ on post-fs-data
 
 on early-boot
     start vendor.sensors
+    chown system graphics /sys/bus/platform/devices/soc:xiaomi_fingerprint/fingerdown
+    chmod 0664 /sys/bus/platform/devices/soc:xiaomi_fingerprint/fingerdown
+    chown system graphics /sys/bus/platform/devices/soc:xiaomi_fingerprint/actpower
+    chmod 0664 /sys/bus/platform/devices/soc:xiaomi_fingerprint/actpower
 
 on boot
     chmod 0664 /sys/class/thermal/thermal_message/sconfig
