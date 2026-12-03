@@ -9,6 +9,7 @@ ro.miui.                    u:object_r:exported_system_prop:s0
 ro.product.mod_device       u:object_r:exported_default_prop:s0 exact string
 
 # Camera
+persist.vendor.low.cutoff     u:object_r:exported_system_prop:s0
 ro.camera.req.fmq.size        u:object_r:camera_config_prop:s0 exact int
 ro.camera.res.fmq.size        u:object_r:camera_config_prop:s0 exact int
 persist.camera.aiasd.isovalue u:object_r:camera_config_prop:s0 exact int
