@@ -9,4 +9,5 @@ service vendor.mi_thermald /vendor/bin/mi_thermald
     class main
     user root
     group system
+    disabled
     seclabel u:r:mi_thermald:s0
