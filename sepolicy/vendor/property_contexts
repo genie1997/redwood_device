@@ -1,6 +1,9 @@
 # Camera
 vendor.camera.sensor.               u:object_r:vendor_camera_sensor_prop:s0
 ro.boot.camera.config               u:object_r:vendor_camera_sensor_prop:s0
+persist.vendor.cam.icap.dump        u:object_r:vendor_camera_prop:s0
+persist.vendor.cameraid.totalnum    u:object_r:vendor_camera_prop:s0
+persist.vendor.EnableP3ColorSpace   u:object_r:vendor_camera_prop:s0
 
 # CPU ID
 ro.boot.cpuid                       u:object_r:vendor_cpuid_prop:s0
