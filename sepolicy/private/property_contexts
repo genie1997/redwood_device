@@ -7,12 +7,19 @@ ro.product.vendor.marketname u:object_r:build_vendor_prop:s0 exact string
 ro.cust.test                u:object_r:exported_system_prop:s0 exact string
 ro.miui.                    u:object_r:exported_system_prop:s0
 ro.product.mod_device       u:object_r:exported_default_prop:s0 exact string
+ro.carrier.name             u:object_r:exported_default_prop:s0 exact string
+persist.hydra.mem_trace     u:object_r:exported_system_prop:s0 exact
 
 # Camera
 persist.vendor.low.cutoff     u:object_r:exported_system_prop:s0
 ro.camera.req.fmq.size        u:object_r:camera_config_prop:s0 exact int
 ro.camera.res.fmq.size        u:object_r:camera_config_prop:s0 exact int
 persist.camera.aiasd.isovalue u:object_r:camera_config_prop:s0 exact int
+persist.camera.bokeh.blur     u:object_r:camera_config_prop:s0 exact
+persist.camera.capture.misegment.dump u:object_r:camera_config_prop:s0 exact
+persist.camera.miai.sll.brightness u:object_r:camera_config_prop:s0 exact
+persist.camera.miai.sll.contrast u:object_r:camera_config_prop:s0 exact
+persist.camera.miai.sll.sharpness u:object_r:camera_config_prop:s0 exact
 
 # Sensors
 persist.sensor.sardisable     u:object_r:sensors_hal_prop:s0 exact
